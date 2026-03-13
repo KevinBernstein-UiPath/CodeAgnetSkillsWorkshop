@@ -1,0 +1,10 @@
+{
+  "name": "Automation Pack",
+  "metric": "bundle",
+  "included_units": "limited attended rights",
+  "runtime_rights": "light attended usage implied",
+  "test_automation": "bundled",
+  "non_production": "general non-prod wording",
+  "transferability": "customer account level",
+  "renewal_treatment": "legacy renewal path"
+}

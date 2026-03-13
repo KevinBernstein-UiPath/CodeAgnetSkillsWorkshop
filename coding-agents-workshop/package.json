@@ -1,0 +1,19 @@
+{
+  "name": "coding-agents-workshop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node src/build_deck.js",
+    "render": "python3 /Users/kevin.bernstein/.codex/skills/slides/scripts/render_slides.py \"dist/Coding Agents for Business Power Users - UiPath Pricing Licensing Workshop.pptx\" --output_dir rendered",
+    "montage": "python3 /Users/kevin.bernstein/.codex/skills/slides/scripts/create_montage.py --input_dir rendered --output_file dist/workshop-montage.png",
+    "smoke-demo2": "python3 demo_assets/demo2/compare_constructs.py demo_assets/demo2/construct_a.json demo_assets/demo2/construct_b.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}

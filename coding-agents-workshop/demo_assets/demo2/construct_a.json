@@ -1,0 +1,10 @@
+{
+  "name": "Platform Starter",
+  "metric": "named_builder_seats",
+  "included_units": 3,
+  "runtime_rights": "none implied",
+  "test_automation": "add-on only",
+  "non_production": "sandbox only",
+  "transferability": "customer legal entity only",
+  "renewal_treatment": "current term grandfathering allowed if previously quoted"
+}
